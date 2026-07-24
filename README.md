@@ -1,6 +1,6 @@
 <div align="center">
 
-# Andrés J. Jiménez Leandro
+# Andrés Joseph Jiménez Leandro
 
 ### Senior Full-Stack Developer · AI & Cloud Technical Program Manager · University Lecturer
 
