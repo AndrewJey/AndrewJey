@@ -10,6 +10,7 @@ Building cloud-native and AI-enabled systems.
 
 [![CodeTrace Profile](https://img.shields.io/badge/Professional_Profile-CodeTrace-2563EB?style=for-the-badge&logo=codetrace&logoColor=white)](https://codetrace.com/users/AndrewJey)
 [![GitHub](https://img.shields.io/badge/GitHub-AndrewJey-181717?style=for-the-badge&logo=github)](https://github.com/AndrewJey)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andres_Jimenez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andresjosephjimenezleandro/)
 
 </div>
 
