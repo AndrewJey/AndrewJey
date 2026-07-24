@@ -4,9 +4,9 @@
 
 ### Senior Full-Stack Developer · AI & Cloud Technical Program Manager · University Lecturer
 
-**Azure · AWS · Kubernetes · Docker · Django · Java · C# · Python · Vue.js**
+**Azure · AWS · Kubernetes · Docker · Java · C# · Python · Django · Vue**
 
-Building cloud-native and AI-enabled systems from Costa Rica.
+Building cloud-native and AI-enabled systems.
 
 [![CodeTrace Profile](https://img.shields.io/badge/Professional_Profile-CodeTrace-2563EB?style=for-the-badge&logo=codetrace&logoColor=white)](https://codetrace.com/users/AndrewJey)
 [![GitHub](https://img.shields.io/badge/GitHub-AndrewJey-181717?style=for-the-badge&logo=github)](https://github.com/AndrewJey)
