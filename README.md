@@ -14,6 +14,8 @@ Building cloud-native and AI-enabled systems.
 
 </div>
 
+https://andres-jimenez-cv.andrewjey.chatgpt.site/en/
+
 ---
 
 ## Professional Profile
@@ -122,6 +124,7 @@ My teaching and leadership approach emphasizes clear architecture, disciplined i
 > Documentation as part of the product.  
 > Technology in service of real human needs.
 
+Online CV: **https://andres-jimenez-cv.andrewjey.chatgpt.site/en/**
 ---
 
 <div align="center">
