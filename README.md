@@ -1,9 +1,3 @@
-<!-- local-development:start -->
-## Desarrollo local
-
-Consulta [RUNNING.md](RUNNING.md) para ubicar cada componente, abrirlo en su IDE, compilarlo y conocer las comprobaciones realizadas y los requisitos pendientes.
-<!-- local-development:end -->
-
 <div align="center">
 
 # Andrés Joseph Jiménez Leandro
@@ -17,10 +11,9 @@ Building cloud-native and AI-enabled systems.
 [![CodeTrace Profile](https://img.shields.io/badge/Professional_Profile-CodeTrace-2563EB?style=for-the-badge&logo=codetrace&logoColor=white)](https://codetrace.com/users/AndrewJey)
 [![GitHub](https://img.shields.io/badge/GitHub-AndrewJey-181717?style=for-the-badge&logo=github)](https://github.com/AndrewJey)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Andres_Jimenez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andresjosephjimenezleandro/)
+[![Online CV](https://img.shields.io/badge/Online_CV-Portfolio-0F766E?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://andres-jimenez-cv.andrewjey.chatgpt.site/en/)
 
 </div>
-
-https://andres-jimenez-cv.andrewjey.chatgpt.site/en/
 
 ---
 
@@ -130,13 +123,18 @@ My teaching and leadership approach emphasizes clear architecture, disciplined i
 > Documentation as part of the product.  
 > Technology in service of real human needs.
 
-Online CV: **https://andres-jimenez-cv.andrewjey.chatgpt.site/en/**
+Online CV: [andres-jimenez-cv.andrewjey.chatgpt.site/en/](https://andres-jimenez-cv.andrewjey.chatgpt.site/en/)
 ---
 
 <div align="center">
 
 ### Building systems that are understandable, maintainable, secure, and useful.
 
-[Professional Profile](https://codetrace.com/users/AndrewJey) · [Repositories](https://github.com/AndrewJey?tab=repositories)
+[Professional Profile](https://codetrace.com/users/AndrewJey) · [Repositories](https://github.com/AndrewJey?tab=repositories) · [Online CV](https://andres-jimenez-cv.andrewjey.chatgpt.site/en/)
 
 </div>
+
+<!-- local-development:start -->
+---
+<sub>Desarrollo local: consulta [RUNNING.md](RUNNING.md) para referencias y comprobaciones del repositorio.</sub>
+<!-- local-development:end -->
