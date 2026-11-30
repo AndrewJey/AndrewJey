@@ -1,0 +1,24 @@
+<svg width="1200" height="96" viewBox="0 0 1200 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Building systems that are understandable, maintainable, secure, and useful.</title>
+  <defs>
+    <linearGradient id="f-bg-light" x1="0" y1="0" x2="1200" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <linearGradient id="f-line-light" x1="300" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .quote { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #0F172A; }
+      .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 500; fill: #475569; letter-spacing: 1px; }
+    </style>
+  </defs>
+  <rect width="1200" height="96" rx="14" fill="url(#f-bg-light)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="94.5" rx="13.25" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="300" y="16" width="600" height="2" rx="1" fill="url(#f-line-light)"/>
+  <text x="600" y="49" text-anchor="middle" class="quote">Building systems that are understandable, maintainable, secure, and useful.</text>
+  <text x="600" y="74" text-anchor="middle" class="sub">SAN CARLOS, COSTA RICA  ·  SPANISH (NATIVE) · ENGLISH (C1+)</text>
+</svg>

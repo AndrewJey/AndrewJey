@@ -1,0 +1,115 @@
+<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Andrés Joseph Jiménez Leandro — Azure Cloud Solutions Architect, AI Engineer, Founder &amp; University Lecturer</title>
+  <desc id="desc">Light theme GitHub profile banner highlighting cloud architecture, AI engineering, full-stack software leadership, and university teaching.</desc>
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <radialGradient id="glow-blue-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 95) rotate(135) scale(340 240)">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-teal-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 240) rotate(30) scale(300 180)">
+      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-l" x1="56" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0F172A" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip-light">
+      <rect width="1200" height="270" rx="16"/>
+    </clipPath>
+    <style>
+      .eyebrow { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 2px; fill: #0369A1; }
+      .name { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 38px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .role { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16.5px; font-weight: 600; fill: #334155; }
+      .tagline { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #475569; }
+      .pill-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #1E293B; }
+      .node-label { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #0369A1; }
+      .pulse { animation: pulseAnim 4s ease-in-out infinite; }
+      .pulse-delay { animation: pulseAnim 4s ease-in-out 2s infinite; }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-light)">
+    <rect width="1200" height="270" rx="16" fill="url(#bg-light)"/>
+    <rect width="1200" height="270" fill="url(#grid-light)"/>
+    <rect width="1200" height="270" fill="url(#glow-blue-l)"/>
+    <rect width="1200" height="270" fill="url(#glow-teal-l)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="15.25" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <!-- Top accent bar -->
+    <rect x="56" y="34" width="380" height="3" rx="1.5" fill="url(#accent-line-l)"/>
+
+    <!-- Left Content -->
+    <text x="56" y="64" class="eyebrow">COSTA RICA  ·  10+ YEARS IN SOFTWARE ENGINEERING</text>
+    <text x="56" y="114" class="name">Andrés Joseph Jiménez Leandro</text>
+    <text x="56" y="146" class="role">Azure Cloud Solutions Architect · AI Engineer · UTN Lecturer</text>
+    <text x="56" y="175" class="tagline">Cloud-native platforms, AI workflows &amp; technical leadership built to last.</text>
+
+    <!-- Pillars / Focus Pills -->
+    <g transform="translate(56, 202)">
+      <rect x="0" y="0" width="136" height="30" rx="15" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.35"/>
+      <circle cx="16" cy="15" r="4" fill="#0284C7"/>
+      <text x="28" y="19" class="pill-text">Azure &amp; AKS</text>
+
+      <rect x="148" y="0" width="176" height="30" rx="15" fill="#FFFFFF" stroke="#0F766E" stroke-opacity="0.35"/>
+      <circle cx="164" cy="15" r="4" fill="#0F766E"/>
+      <text x="176" y="19" class="pill-text">AI · LLM · RAG · MCP</text>
+
+      <rect x="336" y="0" width="224" height="30" rx="15" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.35"/>
+      <circle cx="352" cy="15" r="4" fill="#4F46E5"/>
+      <text x="364" y="19" class="pill-text">Full-Stack · .NET · Python</text>
+
+      <rect x="572" y="0" width="144" height="30" rx="15" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.4"/>
+      <circle cx="588" cy="15" r="4" fill="#D97706"/>
+      <text x="600" y="19" class="pill-text">Founder &amp; CEO</text>
+    </g>
+
+    <!-- Right Architectural Topology Illustration -->
+    <g transform="translate(810, 32)">
+      <!-- Connectors -->
+      <path d="M 170 58 L 72 102 M 170 58 L 268 102 M 72 102 L 170 159 M 268 102 L 170 159 M 134 102 L 200 102" stroke="#0284C7" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path d="M 170 176 L 170 198" stroke="#0F766E" stroke-opacity="0.4" stroke-width="1.5"/>
+
+      <!-- Outer Orbit Rings -->
+      <circle cx="170" cy="102" r="92" stroke="#0284C7" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="170" cy="102" r="64" stroke="#0F766E" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="6 6"/>
+
+      <!-- Top Node: CLOUD -->
+      <rect x="104" y="24" width="132" height="34" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.6"/>
+      <circle cx="120" cy="41" r="4" fill="#0284C7" class="pulse"/>
+      <text x="132" y="45" class="node-label">AKS / AZURE</text>
+
+      <!-- Left Node: AI -->
+      <rect x="10" y="85" width="124" height="34" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-opacity="0.6"/>
+      <circle cx="26" cy="102" r="4" fill="#0F766E" class="pulse-delay"/>
+      <text x="38" y="106" class="node-label">LLM · RAG</text>
+
+      <!-- Right Node: MCP -->
+      <rect x="200" y="85" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.6"/>
+      <circle cx="216" cy="102" r="4" fill="#4F46E5" class="pulse"/>
+      <text x="228" y="106" class="node-label">MCP · AGENTS</text>
+
+      <!-- Bottom Node: DATA -->
+      <rect x="96" y="142" width="148" height="34" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
+      <circle cx="112" cy="159" r="4" fill="#0284C7" class="pulse-delay"/>
+      <text x="124" y="163" class="node-label">PGSQL · CI/CD</text>
+
+      <!-- Caption -->
+      <text x="170" y="214" text-anchor="middle" class="node-label" fill-opacity="0.75">ARCHITECTURE · AUTOMATION · DELIVERY</text>
+    </g>
+  </g>
+</svg>
